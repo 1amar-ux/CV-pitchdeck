@@ -1,0 +1,6 @@
+{
+  "name": "Cinevenue - Theatre Partnership Proposal Deck",
+  "description": "Interactive presentation deck and partnership proposal for Cinevenue - connecting audiences and empowering theatres in AP & Telangana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
